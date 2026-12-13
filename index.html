@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BT MARKET</title>
+<meta name="claude:search" content="BT MARKET is a storefront for selling Telegram channels. Visitors browse a side-scrolling pricing section, customer proof messages and an FAQ, then tap Contact Me to open Telegram. An admin login lets the owner edit plans, photos, proofs and contact details. Dark, minimal shadcn-style design.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><button class="btn" id="menu" aria-label="Menu">☰</button> BT MARKET</div>
+<aside class="side" id="side">
+  <div class="brand"><i>BT</i>BT MARKET</div>
+  <button class="nav on" data-go="home">🏠 Home</button>
+  <button class="nav" data-go="pricing">💰 Pricing</button>
+  <button class="nav" data-go="proof">✅ Proof</button>
+  <button class="nav" data-go="faq">❓ FAQ</button>
+  <button class="nav" data-go="contact">✉️ Contact</button>
+  <div class="sp"></div>
+  <button class="nav" id="adminBtn">🔐 Admin</button>
+</aside>
+
+<main>
+  <section id="home">
+    <span class="badge">Telegram channels for sale</span>
+    <h1>BT MARKET</h1>
+    <p class="sub" style="margin-top:14px;max-width:520px">Ready-made Telegram channels, fair prices, fast delivery. Check the plans, read the proof, then contact me directly.</p>
+    <button class="btn p" data-go="pricing">View Pricing →</button>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <p class="sub">Scroll sideways →</p>
+    <div class="scroller" id="plans"></div>
+  </section>
+
+  <section id="proof">
+    <h2>Customer Proof</h2>
+    <p class="sub">What trusted customers say.</p>
+    <div class="scroller" id="proofs"></div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p class="sub">Common questions.</p>
+    <details><summary>How will the channel be delivered?</summary><p>As soon as your payment is confirmed, the channel ownership is transferred to you on Telegram.</p></details>
+    <details><summary>Which payment methods are accepted?</summary><p>UPI and other methods are available. Message me from the Contact section for details.</p></details>
+    <details><summary>Are the subscribers real?</summary><p>Each plan lists its subscriber count. If you have any doubts, ask before you buy.</p></details>
+    <details><summary>Is there a refund?</summary><p>If there is any issue before delivery, contact me and we will sort it out.</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <div class="cphoto" id="cphoto">Photo</div>
+      <div><b id="cname">@username</b><p class="sub" style="margin:4px 0 0">Message me directly on Telegram.</p></div>
+      <a class="btn tg" id="cbtn" href="#" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 15.17l-.4 4.1c.57 0 .82-.25 1.12-.54l2.69-2.57 5.57 4.08c1.02.57 1.74.27 2-.95L23.9 4.7c.33-1.52-.55-2.12-1.54-1.75L1.9 10.84c-1.4.55-1.38 1.33-.25 1.68l5.26 1.64L19.1 6.4c.58-.38 1.1-.17.67.21z"/></svg>
+        Contact Me
+      </a>
+      <div class="gal" id="gal"></div>
+    </div>
+  </section>
+</main>
+
+<div class="overlay" id="login">
+  <div class="card dlg">
+    <h2 style="margin:0">Admin Login</h2>
+    <label>Admin name<input id="u" autocomplete="username"></label>
+    <label>Password<input id="p" type="password" autocomplete="current-password"></label>
+    <div class="err" id="err"></div>
+    <div style="display:flex;gap:8px"><button class="btn p" id="doLogin" style="flex:1">Login</button><button class="btn" id="cancel">Cancel</button></div>
+  </div>
+</div>
+
+<div id="admin">
+  <div class="ahead"><h2 style="margin:0">Admin Panel</h2><button class="btn" id="logout">Logout</button></div>
+  <p class="note">Changes are saved in this browser only (localStorage). Visitors will not see your edits here; that needs a shared database, which can be added later.</p>
+  <div class="tabs"><button class="btn on" data-tab="aplans">Pricing</button><button class="btn" data-tab="aproofs">Proof</button><button class="btn" data-tab="acontact">Contact</button></div>
+  <div id="aplans"></div><div id="aproofs" hidden></div><div id="acontact" hidden></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
