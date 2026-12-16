@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#ff6444">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BT MARKET</title>
 <meta name="claude:search" content="BT MARKET is a storefront for selling Telegram channels. Visitors browse a side-scrolling pricing section, customer proof messages and an FAQ, then tap Contact Me to open Telegram. An admin login lets the owner edit plans, photos, proofs and contact details. Dark, minimal shadcn-style design.">
@@ -24,25 +25,26 @@
 <main>
   <section id="home">
     <span class="badge">Telegram channels for sale</span>
-    <h1>BT MARKET</h1>
+    <h1>BT <span>MARKET</span></h1>
     <p class="sub" style="margin-top:14px;max-width:520px">Ready-made Telegram channels, fair prices, fast delivery. Check the plans, read the proof, then contact me directly.</p>
     <button class="btn p" data-go="pricing">View Pricing →</button>
+    <div class="chips"><span class="chip">📢 Telegram channels</span><span class="chip">⚡ Fast delivery</span><span class="chip">✅ Trusted seller</span></div>
   </section>
 
   <section id="pricing">
-    <h2>Pricing</h2>
+    <h2>💰 Pricing</h2>
     <p class="sub">Scroll sideways →</p>
     <div class="scroller" id="plans"></div>
   </section>
 
   <section id="proof">
-    <h2>Customer Proof</h2>
+    <h2>✅ Customer Proof</h2>
     <p class="sub">What trusted customers say.</p>
     <div class="scroller" id="proofs"></div>
   </section>
 
   <section id="faq">
-    <h2>FAQ</h2>
+    <h2>💬 FAQ</h2>
     <p class="sub">Common questions.</p>
     <details><summary>How will the channel be delivered?</summary><p>As soon as your payment is confirmed, the channel ownership is transferred to you on Telegram.</p></details>
     <details><summary>Which payment methods are accepted?</summary><p>UPI and other methods are available. Message me from the Contact section for details.</p></details>
@@ -51,7 +53,7 @@
   </section>
 
   <section id="contact">
-    <h2>Contact</h2>
+    <h2>✉️ Contact</h2>
     <div class="contact">
       <div class="cphoto" id="cphoto">Photo</div>
       <div><b id="cname">@username</b><p class="sub" style="margin:4px 0 0">Message me directly on Telegram.</p></div>
@@ -83,4 +85,4 @@
 
 <script src="script.js"></script>
 </body>
-</html>
+      </html>
