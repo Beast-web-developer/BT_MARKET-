@@ -1,6 +1,6 @@
-:root{--background:oklch(1 0 0);--foreground:oklch(.145 0 0);--card:oklch(1 0 0);--card-foreground:oklch(.145 0 0);--primary:oklch(.205 0 0);--primary-foreground:oklch(.985 0 0);--secondary:oklch(.97 0 0);--muted:oklch(.97 0 0);--muted-foreground:oklch(.5 0 0);--accent:oklch(.95 0 0);--destructive:oklch(.58 .22 27);--border:oklch(.92 0 0);--input:oklch(.92 0 0);--ring:oklch(.7 0 0);--tg:#229ED9;--radius:.75rem}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--background:oklch(.145 0 0);--foreground:oklch(.985 0 0);--card:oklch(.205 0 0);--card-foreground:oklch(.985 0 0);--primary:oklch(.922 0 0);--primary-foreground:oklch(.205 0 0);--secondary:oklch(.269 0 0);--muted:oklch(.269 0 0);--muted-foreground:oklch(.708 0 0);--accent:oklch(.269 0 0);--border:oklch(1 0 0/10%);--input:oklch(1 0 0/15%);--ring:oklch(.556 0 0)}}
-:root[data-theme="dark"]{--background:oklch(.145 0 0);--foreground:oklch(.985 0 0);--card:oklch(.205 0 0);--card-foreground:oklch(.985 0 0);--primary:oklch(.922 0 0);--primary-foreground:oklch(.205 0 0);--secondary:oklch(.269 0 0);--muted:oklch(.269 0 0);--muted-foreground:oklch(.708 0 0);--accent:oklch(.269 0 0);--border:oklch(1 0 0/10%);--input:oklch(1 0 0/15%);--ring:oklch(.556 0 0)}
+:root{--background:#fff8f3;--foreground:#2b1d1a;--card:#ffffff;--card-foreground:#2b1d1a;--primary:#ff6444;--primary-foreground:#ffffff;--secondary:#fff0e8;--muted:#fff0e8;--muted-foreground:#8a6f66;--accent:#ffe6db;--destructive:#d92d20;--border:#f3d9cc;--input:#f0cfc0;--ring:#ff6444;--tg:#229ED9;--radius:1.1rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--background:#1d1411;--foreground:#fdeee8;--card:#2a1d19;--card-foreground:#fdeee8;--primary:#ff6444;--primary-foreground:#ffffff;--secondary:#36251f;--muted:#36251f;--muted-foreground:#c9a99d;--accent:#43302a;--border:#4a352e;--input:#5a423a;--ring:#ff6444}}
+:root[data-theme="dark"]{--background:#1d1411;--foreground:#fdeee8;--card:#2a1d19;--card-foreground:#fdeee8;--primary:#ff6444;--primary-foreground:#ffffff;--secondary:#36251f;--muted:#36251f;--muted-foreground:#c9a99d;--accent:#43302a;--border:#4a352e;--input:#5a423a;--ring:#ff6444}
 *{box-sizing:border-box;margin:0}
 html{box-sizing:border-box;height:100%;scroll-behavior:smooth;scroll-padding-top:70px}
 body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--background);color:var(--foreground);min-height:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -66,3 +66,22 @@ input:focus-visible,.btn:focus-visible,.nav:focus-visible{outline:2px solid var(
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .note{font-size:.8rem;color:var(--muted-foreground);max-width:640px;line-height:1.5;margin-bottom:16px}
 @media(max-width:820px){.side{transform:translateX(-100%)}.side.open{transform:none}.top{display:flex;position:fixed;top:0;left:0;right:0;z-index:20;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;background:var(--card);border-bottom:1px solid var(--border);font-weight:800;letter-spacing:.04em}main{margin-left:0;padding-top:76px}body{padding-top:0}.two{grid-template-columns:1fr}}
+
+/* Namma Kalvi inspired: coral #ff6444, warm background, rounded friendly cards */
+body{background-image:radial-gradient(900px 380px at 85% -120px,rgb(255 100 68/.14),transparent)}
+.card{box-shadow:0 8px 24px rgb(255 100 68/.10)}
+.plan{transition:transform .15s}
+.plan:hover{transform:translateY(-3px)}
+.btn{border-radius:999px}
+.btn.p{background:var(--primary);color:#fff;font-weight:700;box-shadow:0 6px 16px rgb(255 100 68/.35)}
+.nav{border-radius:14px}
+.nav.on{background:var(--accent);color:var(--primary);font-weight:700}
+.brand i{background:var(--primary);color:#fff}
+.badge{background:var(--accent);color:var(--primary);border-color:transparent;font-weight:700}
+h1 span{color:var(--primary)}
+.row.price b{color:var(--primary)}
+.av{background:var(--primary);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:8px 14px;font-size:.88rem;font-weight:600}
+details{border-radius:var(--radius)}
+details[open]{border-color:var(--primary)}
