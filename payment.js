@@ -1,6 +1,6 @@
 // ===== CHANGE THESE =====
 var TELEGRAM_USERNAME = "BEAST_1K"; // Telegram username without @
-var QR_IMAGE = "image/qr.png";          // put your QR image here
+var QR_IMAGE = "image/fam_qr_1024.png";          // put your QR image here
 // ========================
 (function () {
   var clock = document.getElementById("clock");
